@@ -47,7 +47,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 ## Your ladder
 
-- **Before this role:** [Startup Product & GTM](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum)
+- **Before this role:** [Founding Designer](https://github.com/ai-startup-curriculum/founding-designer-learning), [Startup Product & GTM](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum)
 - **After this role:** [Startup Finance & Fundraising](https://github.com/ai-startup-curriculum/startup-finance-fundraising-curriculum)
 
 ## Scenario: One model upgrade, six orgs
